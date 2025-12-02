@@ -78,9 +78,6 @@ importers:
       '@pinia/nuxt':
         specifier: ^0.5.5
         version: 0.5.5(magicast@0.3.5)(typescript@5.8.3)(vue@3.5.15(typescript@5.8.3))
-      '@productdevbook/chatwoot':
-        specifier: ^2.0.0
-        version: 2.0.0(magicast@0.3.5)(vue@3.5.15(typescript@5.8.3))
       '@readme/httpsnippet':
         specifier: ^11.0.0
         version: 11.0.0
@@ -308,7 +305,7 @@ importers:
         version: 1.3.2
       validator:
         specifier: ^13.12.0
-        version: 13.15.20
+        version: 13.15.22
       vue-advanced-cropper:
         specifier: ^2.8.9
         version: 2.8.9(vue@3.5.15(typescript@5.8.3))
@@ -961,7 +958,7 @@ importers:
         version: 11.1.0
       validator:
         specifier: ^13.12.0
-        version: 13.15.20
+        version: 13.15.22
       xlsx:
         specifier: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
         version: https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
@@ -1112,7 +1109,7 @@ importers:
         version: 1.4.0
       validator:
         specifier: ^13.12.0
-        version: 13.15.20
+        version: 13.15.22
     devDependencies:
       '@types/jest':
         specifier: ^29.5.14
@@ -4336,11 +4333,6 @@ packages:
     resolution: {integrity: sha512-5NCTbZjw7a+WIZ/ey6G8SY+YKcyM2zBF0hOT1muvqC9TbVtTCr5Qv3RL/2iNDOzLUHEvo4I1uEfioyfuNOGK8Q==}
     peerDependencies:
       '@opentelemetry/api': ^1.8
-
-  '@productdevbook/chatwoot@2.0.0':
-    resolution: {integrity: sha512-9A8LY3Jw+KEA3pKJ3zB4zooq4QJ5IdHDBsFhemMuTb3QI/JO0WeWtV1kPO+DYMuGp/FLaHe3T81fh5pAXSlh6g==}
-    peerDependencies:
-      vue: '>=3.3.0'
 
   '@purge-icons/core@0.10.0':
     resolution: {integrity: sha512-AtJbZv5Yy+vWX5v32DPTr+CW7AkSK8HJx52orDbrYt/9s4lGM2t4KKAmwaTQEH2HYr2HVh1mlqs54/S1s3WT1g==}
@@ -14425,8 +14417,8 @@ packages:
     resolution: {integrity: sha512-OljLrQ9SQdOUqTaQxqL5dEfZWrXExyyWsozYlAWFawPVNuD83igl7uJD2RTkNMbniIYgt8l81eCJGIdQF7avLQ==}
     engines: {node: ^14.17.0 || ^16.13.0 || >=18.0.0}
 
-  validator@13.15.20:
-    resolution: {integrity: sha512-KxPOq3V2LmfQPP4eqf3Mq/zrT0Dqp2Vmx2Bn285LwVahLc+CsxOM0crBHczm8ijlcjZ0Q5Xd6LW3z3odTPnlrw==}
+  validator@13.15.22:
+    resolution: {integrity: sha512-uT/YQjiyLJP7HSrv/dPZqK9L28xf8hsNca01HSz1dfmI0DgMfjopp1rO/z13NeGF1tVystF0Ejx3y4rUKPw+bQ==}
     engines: {node: '>= 0.10'}
 
   validator@13.15.23:
@@ -19028,14 +19020,6 @@ snapshots:
       '@opentelemetry/instrumentation': 0.57.2(@opentelemetry/api@1.9.0)
     transitivePeerDependencies:
       - supports-color
-
-  '@productdevbook/chatwoot@2.0.0(magicast@0.3.5)(vue@3.5.15(typescript@5.8.3))':
-    dependencies:
-      '@nuxt/kit': 3.17.4(magicast@0.3.5)
-      defu: 6.1.4
-      vue: 3.5.15(typescript@5.8.3)
-    transitivePeerDependencies:
-      - magicast
 
   '@purge-icons/core@0.10.0(encoding@0.1.13)':
     dependencies:
@@ -31387,7 +31371,7 @@ snapshots:
 
   validate-npm-package-name@5.0.1: {}
 
-  validator@13.15.20: {}
+  validator@13.15.22: {}
 
   validator@13.15.23: {}
 
